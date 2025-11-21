@@ -1,0 +1,10 @@
+{% sw_extends '@Storefront/storefront/element/cms-element-blog-detail.html.twig' %}
+
+{% block werkl_blog_detail %}
+    {% set url = page.getExtension('werkl_blog_path')[0][0] %}
+    {% if url %}
+        <a href="/navigation/{{url}}">{{ 'openblogwareExtension.backButton'|trans }}</a>
+    {% endif %} 
+    {{ parent() }}
+{% endblock %}
+

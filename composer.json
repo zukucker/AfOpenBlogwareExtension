@@ -1,0 +1,27 @@
+{
+    "name": "af-open-blogware-extension/af-open-blogware-extension",
+    "description": "af-open-blogware-extension/af-open-blogware-extension",
+    "type": "shopware-platform-plugin",
+    "version": "1.0.0",
+    "license": "MIT",
+    "require": {
+        "shopware/core": "~6.7.0"
+    },
+    "extra": {
+        "shopware-plugin-class": "AfOpenBlogwareExtension\\AfOpenBlogwareExtension",
+        "label": {
+            "de-DE": "Erweiterung für OpenBlogware(Zurück Button)",
+            "en-GB": "Extension for openblogware (Return to listing button)"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "AfOpenBlogwareExtension\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AfOpenBlogwareExtension\\Tests\\": "tests/"
+        }
+    }
+}
